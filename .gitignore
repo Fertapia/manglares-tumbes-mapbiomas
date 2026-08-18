@@ -1,0 +1,21 @@
+# Datos (abiertos, no se versionan; ver README)
+*.tif
+*.tiff
+*.shp
+*.shx
+*.dbf
+*.prj
+*.geojson
+*.kmz
+03_DATA_RAW/
+04_DATA_PROCESSED/
+08_OUTPUTS/
+09_FIGURES/
+# Credenciales / entorno (NUNCA versionar)
+.Renviron
+.Rhistory
+.RData
+*.Rproj.user
+credentials*
+*.json
+.config/
